@@ -1,0 +1,23 @@
+# Byte-code files
+__pycache__/
+*.pyc
+
+# Distribution / packaging
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+*.whl
+
+# IDE-specific files
+.idea/
+.vscode/
+
+# Environment variables
+.env
+
+# Logs and databases
+*.log
+*.sqlite3
